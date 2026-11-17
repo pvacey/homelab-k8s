@@ -41,7 +41,7 @@ spec:
         fsGroup: 1000
       containers:
       - name: heroscape
-        image: 192.168.1.196:30500/heroscape-draft:1794846295-f33e83d # {"$imagepolicy": "flux-system:heroscape-policy"}
+        image: 192.168.1.196:30500/heroscape-draft:1794889910-0d0095c # {"$imagepolicy": "flux-system:heroscape-policy"}
         ports:
         - containerPort: 8008
         env:
