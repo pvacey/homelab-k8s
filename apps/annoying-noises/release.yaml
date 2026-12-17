@@ -40,7 +40,7 @@ spec:
         - name: DISCORD_GUILD_ID
           value: "790021340509896704"
         - name: DISCORD_REDIRECT_URI
-          value: http://dota.botched.tech/auth/discord/callback
+          value: https://dota.botched.tech/auth/discord/callback
         - name: DISCORD_CLIENT_ID
           value: "1459638179920613376"
         - name: DISCORD_CLIENT_SECRET
